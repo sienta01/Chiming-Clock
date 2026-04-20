@@ -1,0 +1,9 @@
+{
+  "start_hour": 0,
+  "end_hour": 23,
+  "muted": false,
+  "chime_at_00": true,
+  "chime_at_15": true,
+  "chime_at_30": true,
+  "chime_at_45": true
+}

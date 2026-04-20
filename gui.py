@@ -18,7 +18,7 @@ class SettingsWindow(ctk.CTkToplevel):
 
         # ── Window setup ──────────────────────────────────────────────
         self.title("Chiming Clock – Settings")
-        self.geometry("420x620")
+        self.geometry("420x580")
         self.resizable(False, False)
         self.attributes("-topmost", True)
 
@@ -49,7 +49,7 @@ class SettingsWindow(ctk.CTkToplevel):
 
         subtitle = ctk.CTkLabel(
             self,
-            text="Westminster Quarter chimes configuration",
+            text="Two-tone chimes configuration",
             font=ctk.CTkFont(size=13),
             text_color="gray",
         )
@@ -127,10 +127,10 @@ class SettingsWindow(ctk.CTkToplevel):
         self.q45_var = ctk.BooleanVar(value=self._settings.get("chime_at_45", True))
 
         for label, var in [
-            (":00  Full hour + strikes", self.q00_var),
-            (":15  1st quarter", self.q15_var),
-            (":30  2nd quarter", self.q30_var),
-            (":45  3rd quarter", self.q45_var),
+            (":00  Full hour (H/L/H/L)", self.q00_var),
+            (":15  High tone", self.q15_var),
+            (":30  High / Low", self.q30_var),
+            (":45  High / Low / High", self.q45_var),
         ]:
             ctk.CTkCheckBox(
                 cb_frame, text=label, variable=var,
